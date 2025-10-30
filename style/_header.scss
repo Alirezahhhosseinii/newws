@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  transition: 1s;
+
+}
+header {
+  background-color: rgb(0, 0, 0);
+  text-align: center;
+  justify-content: space-between;
+  display: flex;
+}
+header > h1 {
+  margin: 20px 20px;
+  padding: 1px;
+  color: #dadada;
+}
+ul {
+  text-align: center;
+  display: flex;
+  margin: 15px 15px;
+}
+li {
+  list-style: none;
+  margin: 20px;
+}
+li > a {
+  text-decoration: none;
+  padding: 20px 20px;
+  color: aliceblue;
+  font-size: 17px;
+}
+nav > ul > li > a:hover {
+  color: #ffffff;
+  border-radius: 22px;
+  background-color: #1d6b72;
+}
